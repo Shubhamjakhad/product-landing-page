@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <h1>Smart Wireless Headphones</h1>
+        <p>Experience crystal-clear sound, deep bass, and all-day comfort.</p>
+        <h2>₹2,999</h2>
+        <p class="urgency">🔥 Limited stock available • Free delivery today</p>
+        <button class="cta">Buy Now</button>
+      </div>
+
+      <div class="hero-image">
+        <img id="productImage" src="product.png" alt="Smart Wireless Headphones">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="container">
+      <div class="feature">🎧 Noise Cancellation</div>
+      <div class="feature">🔋 20-Hour Battery</div>
+      <div class="feature">📱 Bluetooth 5.3</div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <div class="container">
+      <h3>Why You'll Love These Headphones</h3>
+      <div class="benefit-grid">
+        <div>🎮 Perfect for Gaming & Calls</div>
+        <div>✈️ Travel Without Noise Distractions</div>
+        <div>🔋 Forget Charging for Days</div>
+        <div>🧠 Comfortable for Long Use</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT HIGHLIGHTS -->
+  <section class="highlights">
+    <div class="container">
+      <h3>Top Highlights</h3>
+      <ul>
+        <li><strong>Brand:</strong> ZEBRONICS</li>
+        <li><strong>Noise Control:</strong> Active Noise Cancellation</li>
+        <li><strong>Battery Life:</strong> Up to 65 Hours Playback</li>
+        <li><strong>Connectivity:</strong> Bluetooth v5.3 + AUX Support</li>
+        <li><strong>Mic:</strong> Detachable Gaming Mic</li>
+        <li><strong>Design:</strong> Foldable & Over-Ear Comfort</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- VARIANTS -->
+  <section class="variants">
+    <div class="container">
+      <h3>Available Colors</h3>
+      <div class="variant-options">
+        <button class="variant active" data-image="product.png">Black</button>
+        <button class="variant" White data-image="productW.png">White</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIFICATIONS -->
+  <section class="specs">
+    <div class="container">
+      <h3>Product Specifications</h3>
+      <table>
+        <tr><td>Form Factor</td><td>Over Ear</td></tr>
+        <tr><td>Driver Size</td><td>40mm Dual Speakers</td></tr>
+        <tr><td>Audio Jack</td><td>3.5mm</td></tr>
+        <tr><td>Bluetooth</td><td>Version 5.3</td></tr>
+        <tr><td>Warranty</td><td>1 Year</td></tr>
+        <tr><td>Replacement</td><td>7 Days</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- RISK REVERSAL -->
+  <section class="guarantee">
+    <div class="container">
+      <div>🔄 7-Day Easy Replacement</div>
+      <div>🛡 1-Year Warranty</div>
+      <div>🚚 Free Delivery</div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="trust">
+    <p>⭐ Rated 4.8/5 by 10,000+ customers</p>
+    <p>✔ 7-Day Replacement • ✔ 1-Year Warranty</p>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta">
+    <h2>Ready to Upgrade Your Sound?</h2>
+    <button class="cta">Buy Now for ₹2,999</button>
+  </section>
+
+<script>
+  const variants = document.querySelectorAll(".variant");
+  const productImage = document.getElementById("productImage");
+
+  variants.forEach(button => {
+    button.addEventListener("click", () => {
+      // remove active from all
+      variants.forEach(btn => btn.classList.remove("active"));
+
+      // activate clicked button
+      button.classList.add("active");
+
+      // change image
+      const imageSrc = button.getAttribute("data-image");
+      productImage.src = imageSrc;
+    });
+  });
+</script>
+
+</body>
+</html>
